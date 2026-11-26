@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro alunos</title>
+</head>
+
+<body>
+
+   
+
+   <form id="formCadastro" action="#">
+
+     <h1>Cadastro de Alunos</h1>
+
+     <label for="nome">Nome Completo:</label>
+     <input type="text" id="nome">
+
+     <label for="dataNascimento">Data de Nascimento:</label>
+     <input type="date" id="dataNascimento">
+
+     <label for="tel">Telefone</label>
+     <input type="tel" id="tel">
+
+     <label for="graduacao">Graduação:</label>
+     <input type="text" id="graduacao">
+
+     <label for="mensalidade">Mensalidade:</label>
+     <input type="text" id="mensalidade">
+
+     <label for="vencimento">Vencimento:</label>
+     <input type="text" id="vencimento">
+
+    <button type="submit">Cadastrar Aluno</button>
+
+    <div id="alunosCadastrados">
+        <h2>Alunos Cadastrados</h2>
+        <ul id="listaAlunos"></ul>
+
+
+   </form>
+
+</body>
+<script src="estrurura.js"></script>
+</html>
