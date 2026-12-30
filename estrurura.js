@@ -1,5 +1,5 @@
-let alunos = JSON.parse(localStorage.getItem('alunos')) || [];
-const alunos = [
+
+const alunosInicias = [
     {id:1,
     nome: 'Ray do Nascimento',
     dataNascimento: '06/01/1996',
@@ -25,6 +25,8 @@ const alunos = [
 
     
 ];
+
+let alunos = JSON.parse(localStorage.getItem('alunos')) || alunosInicias;
 
 alunos[0].statusPagamento = 'pago';
 alunos[0].presencas.push('26/11/2026');
